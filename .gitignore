@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.env
+
+# App data — never commit user videos or processed output
+conference-processor/input/*
+conference-processor/transcripts/*
+conference-processor/summaries/*
+conference-processor/clips/*
+conference-processor/reports/*
+conference-processor/logs/*
+conference-processor/clip_approvals.json
+
+# Secrets
+conference-processor/config.json
+
+# Conductor runtime files
+conductor-logs/
+conductor.pid
+dashboard.pid
+workers.pid
+conductoross.db
+conductoross.db-shm
+conductoross.db-wal
+
+# macOS
+.DS_Store
+
+# Large binaries
+*.jar

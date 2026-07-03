@@ -1,0 +1,24 @@
+{
+  "anthropic_api_key": "",
+  "whisper_model": "base",
+  "max_clips_per_session": 5,
+  "clip_buffer_seconds": 2,
+  "auth_password": "change-me-before-deploy",
+  "max_upload_mb": 1024,
+  "job_ttl_hours": 24,
+  "conductor": {
+    "server_url": "http://localhost:8000/api",
+    "auth_key": "",
+    "auth_secret": ""
+  },
+  "paths": {
+    "input": "input",
+    "transcripts": "transcripts",
+    "summaries": "summaries",
+    "clips": "clips",
+    "reports": "reports",
+    "logs": "logs"
+  },
+  "watch_delay_seconds": 30,
+  "flask_port": 5001
+}
