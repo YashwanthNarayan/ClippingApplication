@@ -55,7 +55,7 @@ If that file exists and is executable, skip to Step 2.
 mkdir -p ~/bin
 ```
 
-**On macOS (Apple Silicon — M1/M2/M3):**
+**On macOS (Apple Silicon — M1/M2/M3/M4/M5 and any future Apple chip):**
 ```bash
 curl -L "https://evermeet.cx/ffmpeg/getrelease/ffmpeg/zip" -o /tmp/ffmpeg.zip
 unzip -o /tmp/ffmpeg.zip -d ~/bin/
